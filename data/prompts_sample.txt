@@ -1,0 +1,11 @@
+Hi
+Summarize this in 3 bullets.
+Write a professional email asking for early release.
+Explain tokenization like I'm 12.
+Give me a workout plan for legs.
+Analyze this paragraph for tone.
+Turn this into JSON with keys: goal, steps, risks.
+https://example.com/a?b=c&d=e
+😂😂😂
+ New York
+ 
